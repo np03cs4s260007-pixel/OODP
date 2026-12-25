@@ -9,7 +9,11 @@ public class StudentManagement {
         addStudent("Anna");
         addStudent("Swastika");
         displayInfo();
+
         searchStudent("Anish");
+
+        deleteStudent("Jagrit");
+
     }
     public static void addStudent(String name) {
         students.add(name);
@@ -20,7 +24,9 @@ public class StudentManagement {
         for (String student : students) {
             System.out.println(student);
         }
+        
     }
+
     public static void searchStudent(String name) {
     if (students.contains(name)) {
     	System.out.println(name+ " found");
@@ -29,4 +35,14 @@ public class StudentManagement {
     	System.out.println(name+ " not found");
 }
     }
+
+    public static void deleteStudent(String name) {
+    	if (students.remove(name)) {
+    		System.out.println(name+" record del successfully");
+    	}else
+    	{
+    		System.out.println(name+" record not found");
+    	}
+		
+	}
 }
