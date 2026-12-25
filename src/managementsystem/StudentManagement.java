@@ -9,6 +9,7 @@ public class StudentManagement {
         addStudent("Anna");
         addStudent("Swastika");
         displayInfo();
+        searchStudent("Anish");
     }
     public static void addStudent(String name) {
         students.add(name);
@@ -19,5 +20,13 @@ public class StudentManagement {
         for (String student : students) {
             System.out.println(student);
         }
+    }
+    public static void searchStudent(String name) {
+    if (students.contains(name)) {
+    	System.out.println(name+ " found");
+    }
+    else {
+    	System.out.println(name+ " not found");
+}
     }
 }
